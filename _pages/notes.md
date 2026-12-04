@@ -7,7 +7,13 @@ nav: true
 nav_order: 3
 ---
 
-The following are notes I have live-TeXed in various courses. Any typographical or mathematical errors are my own.
+The following are notes I have taken in various courses. Most were live-TeXed, so there may very well be typos (please feel free to reach out with any corrections!). Any typographical or mathematical errors are my own.
+
+Duke:
+
+[Math 631: Measure and Integration](https://yqiang7.github.io/duke-math631-notes/measure-and-integration.pdf)
+
+Georgia Tech:
 
 [MATH 4317: Analysis I](https://yqiang7.github.io/gt-math4317-notes/master.pdf)
 
@@ -37,4 +43,4 @@ The following are notes I have live-TeXed in various courses. Any typographical 
 
 [MATH 8803: Representation Theory II](https://yqiang7.github.io/gt-math8803-zei-spring2026-notes/master.pdf)
 
-[MATH 7337: Harmonic Analysis](https://yqiang7.github.io/gt-math7337-notes/master.pdf) (currently missing several lectures)
+[MATH 7337: Harmonic Analysis](https://yqiang7.github.io/gt-math7337-notes/master.pdf) (currently missing a few lectures)
